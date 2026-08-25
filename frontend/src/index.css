@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* ── Dark mode support ─────────────────────────────────────────────────────── */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ── Scrollbar hide utility ────────────────────────────────────────────────── */
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* ── Smooth scrolling ──────────────────────────────────────────────────────── */
+html { scroll-behavior: smooth; }
+
+/* ── 360 spin animation ────────────────────────────────────────────────────── */
+@keyframes spin360 {
+  from { transform: rotateY(0deg); }
+  to   { transform: rotateY(360deg); }
+}
+.animate-spin360 { animation: spin360 8s linear infinite; transform-style: preserve-3d; }
+
+/* ── Swipe carousel ────────────────────────────────────────────────────────── */
+.snap-x { scroll-snap-type: x mandatory; }
+.snap-start { scroll-snap-align: start; }
